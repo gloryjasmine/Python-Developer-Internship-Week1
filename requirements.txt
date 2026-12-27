@@ -1,0 +1,1 @@
+For this beginner project, no external Python packages are required.
